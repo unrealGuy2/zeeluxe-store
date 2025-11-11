@@ -1,0 +1,139 @@
+.pageContainer {
+  max-width: 1200px;
+  margin: 40px auto;
+  padding: 0 5%;
+}
+
+.title {
+  font-family: 'Playfair Display', serif;
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: #F5F5DC;
+  margin-bottom: 40px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: 1fr; /* 1 column on mobile */
+  gap: 50px;
+}
+
+/* --- Form Styles --- */
+.formTitle {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #F5F5DC;
+  margin-bottom: 30px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid rgba(245, 245, 220, 0.2);
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.inputGroup {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.inputGroup label {
+  font-size: 0.9rem;
+  font-weight: 500;
+  color: #F5F5DC;
+  opacity: 0.9;
+}
+
+.inputGroup input {
+  background-color: transparent;
+  border: 1px solid rgba(245, 245, 220, 0.5);
+  border-radius: 5px;
+  padding: 12px;
+  color: #F5F5DC;
+  font-family: 'Montserrat', sans-serif;
+  font-size: 1rem;
+}
+
+.inputGroup input::placeholder {
+  color: #F5F5DC;
+  opacity: 0.6;
+}
+
+.inputRow {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+/* --- Summary Container (re-using from cart) --- */
+.summaryContainer {
+  background-color: #F5F5DC;
+  color: #5F1B22;
+  padding: 30px;
+  border-radius: 10px;
+  align-self: start; 
+  height: fit-content; /* Make it only as tall as its content */
+}
+
+.summaryItem {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.9rem;
+  margin-bottom: 15px;
+}
+
+.summaryItem span:last-child {
+  font-weight: 700;
+}
+
+.summaryRow_total {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 20px;
+  padding-top: 20px;
+  border-top: 1px solid rgba(95, 27, 34, 0.2);
+  font-size: 1.2rem;
+  font-weight: 700;
+}
+
+.payButton {
+  background-color: #5F1B22;
+  color: #F5F5DC;
+  padding: 15px;
+  border: none;
+  border-radius: 5px;
+  width: 100%;
+  font-family: 'Montserrat', sans-serif;
+  font-size: 1rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  margin-top: 30px;
+}
+
+.payButton:hover {
+  opacity: 0.9;
+}
+
+
+/* --- Desktop Layout --- */
+@media (min-width: 768px) {
+  .grid {
+    /* 2 columns, 60% for form, 40% for summary */
+    grid-template-columns: 3fr 2fr; 
+  }
+  
+  .inputRow {
+    flex-direction: row;
+  }
+  
+  .inputRow .inputGroup {
+    flex-grow: 1; /* Make them share space */
+  }
+}

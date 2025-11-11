@@ -1,0 +1,39 @@
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  padding: 20px 5%; /* 20px top/bottom, 5% left/right */
+  background-color: transparent; /* Sits on the maroon background */
+}
+
+.logo a {
+  /* Use the headline font for the logo */
+  font-family: 'Playfair Display', serif;
+  font-size: 1.8rem; /* Make it larger */
+  font-weight: 800;
+}
+
+.navLinks ul {
+  display: flex;
+  gap: 30px; /* Space between links */
+  list-style: none;
+}
+
+.navLinks a {
+  font-size: 1rem;
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  /* Simple animation on hover */
+  transition: opacity 0.3s ease;
+}
+
+.navLinks a:hover {
+  opacity: 0.7; /* Fades slightly on hover */
+}
+
+.cart a {
+  font-size: 1rem;
+  font-weight: 500;
+}

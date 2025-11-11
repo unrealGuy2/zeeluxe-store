@@ -1,0 +1,58 @@
+.hero {
+  /* Make it take up 85% of the screen's height */
+  height: 85vh; 
+  width: 100%;
+  
+  /* This is the magic to center our content */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  
+  /* We'll add a background image here later */
+  /* For now, the maroon background is fine */
+  padding: 0 20px; /* Add some padding for small screens */
+}
+
+.heroContent {
+  max-width: 700px; /* Stop the text from getting too wide */
+}
+
+.heroHeadline {
+  /* Use the headline font */
+  font-family: 'Playfair Display', serif;
+  font-size: 4.5rem; /* Make it HUGE */
+  font-weight: 800;
+  line-height: 1.2; /* Space out the lines a bit */
+}
+
+.heroSubheadline {
+  font-size: 1.25rem;
+  font-weight: 400;
+  margin-top: 20px;
+  margin-bottom: 40px; /* Add space before the button */
+  opacity: 0.9; /* Make it slightly softer than the headline */
+}
+
+.heroButton {
+  /* This creates our button style */
+  background-color: #F5F5DC; /* Cream background */
+  color: #5F1B22;           /* Maroon text */
+  padding: 15px 30px;
+  border-radius: 5px; /* Slightly rounded corners */
+  
+  font-family: 'Montserrat', sans-serif;
+  font-size: 1rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  
+  /* This is our "cool animation" on hover */
+  transition: all 0.3s ease;
+}
+
+.heroButton:hover {
+  /* Make it slightly larger and brighter on hover */
+  transform: scale(1.05);
+  opacity: 0.9;
+}

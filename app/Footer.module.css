@@ -1,0 +1,140 @@
+.footer {
+  width: 100%;
+  /* We are back to the maroon background */
+  background-color: #5F1B22; 
+  color: #F5F5DC;
+  padding: 80px 5% 0 5%; /* 80px top, 0 bottom, 5% sides */
+}
+
+/* This grid is similar to the product grid */
+.grid {
+  display: grid;
+  grid-template-columns: 1fr; /* 1 column on mobile */
+  gap: 50px;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding-bottom: 50px;
+}
+
+.column {
+  /* All content is top-aligned */
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.logo {
+  font-family: 'Playfair Display', serif;
+  font-size: 2rem;
+  font-weight: 800;
+  margin-bottom: 0;
+}
+
+.tagline {
+  font-size: 0.9rem;
+  opacity: 0.8;
+  max-width: 200px;
+}
+
+.colTitle {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 1rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin-bottom: 10px;
+}
+
+.links {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.links a {
+  font-size: 0.9rem;
+  opacity: 0.8;
+  transition: opacity 0.3s ease;
+}
+
+.links a:hover {
+  opacity: 1;
+  text-decoration: underline;
+}
+
+.newsletterText {
+  font-size: 0.9rem;
+  opacity: 0.8;
+}
+
+/* --- Form Styles --- */
+.form {
+  display: flex;
+  flex-direction: column; /* Stack on mobile */
+  gap: 10px;
+}
+
+.input {
+  padding: 12px;
+  border: 1px solid #F5F5DC;
+  background-color: transparent;
+  color: #F5F5DC;
+  border-radius: 5px;
+  font-family: 'Montserrat', sans-serif;
+}
+
+.input::placeholder {
+  color: #F5F5DC;
+  opacity: 0.6;
+}
+
+.button {
+  background-color: #F5F5DC; /* Cream background */
+  color: #5F1B22;           /* Maroon text */
+  padding: 12px;
+  border-radius: 5px;
+  font-family: 'Montserrat', sans-serif;
+  font-size: 0.9rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.button:hover {
+  opacity: 0.9;
+}
+
+/* --- Bottom Bar --- */
+.bottomBar {
+  padding: 20px 0;
+  margin-top: 50px;
+  border-top: 1px solid rgba(245, 245, 220, 0.2); /* Cream border, 20% opacity */
+  text-align: center;
+  font-size: 0.8rem;
+  opacity: 0.7;
+}
+
+/* --- Responsive Grid (for larger screens) --- */
+@media (min-width: 768px) {
+  .grid {
+    grid-template-columns: 1fr 1fr; /* 2 columns */
+  }
+
+  .form {
+    flex-direction: row; /* Side-by-side on desktop */
+  }
+
+  .input {
+    flex-grow: 1; /* Make input take available space */
+  }
+}
+
+@media (min-width: 1024px) {
+  .grid {
+    /* 4 columns */
+    grid-template-columns: 2fr 1fr 1fr 2fr;
+  }
+}
